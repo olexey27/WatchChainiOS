@@ -78,6 +78,7 @@
 
 /* Begin PBXFileReference section */
 		44B8975898806AED072CA193 /* Pods_WatchChainIOS.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_WatchChainIOS.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		4CB246C4EB693EAFF1B3D426 /* Pods-WatchChainIOS.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-WatchChainIOS.release.xcconfig"; path = "Target Support Files/Pods-WatchChainIOS/Pods-WatchChainIOS.release.xcconfig"; sourceTree = "<group>"; };
 		6304456029630B4500AD6DD7 /* LoginController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginController.swift; sourceTree = "<group>"; };
 		6306C79D2971627900357A11 /* BrowserNftAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrowserNftAPI.swift; sourceTree = "<group>"; };
 		6307DCB32989C8560028BA52 /* CreatorController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreatorController.swift; sourceTree = "<group>"; };
@@ -130,6 +131,7 @@
 		63FE27652A0C1FE900400204 /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
 		63FE27682A0C217B00400204 /* Coin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Coin.swift; sourceTree = "<group>"; };
 		63FE276B2A0C242A00400204 /* CoinCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoinCell.swift; sourceTree = "<group>"; };
+		DB3F2AEDA175128DE5788E71 /* Pods-WatchChainIOS.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-WatchChainIOS.debug.xcconfig"; path = "Target Support Files/Pods-WatchChainIOS/Pods-WatchChainIOS.debug.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -306,6 +308,7 @@
 				63D75C06295304E6008F28F0 /* WatchChainIOS */,
 				63D75C05295304E6008F28F0 /* Products */,
 				130F9CE944B6A6D61B89045D /* Frameworks */,
+				A8716C509E3F27A56456570C /* Pods */,
 			);
 			sourceTree = "<group>";
 		};
@@ -404,6 +407,16 @@
 			path = CryptoModels;
 			sourceTree = "<group>";
 		};
+		A8716C509E3F27A56456570C /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				DB3F2AEDA175128DE5788E71 /* Pods-WatchChainIOS.debug.xcconfig */,
+				4CB246C4EB693EAFF1B3D426 /* Pods-WatchChainIOS.release.xcconfig */,
+			);
+			name = Pods;
+			path = Pods;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -491,13 +504,9 @@
 			inputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-WatchChainIOS/Pods-WatchChainIOS-frameworks-${CONFIGURATION}-input-files.xcfilelist",
 			);
-			inputPaths = (
-			);
 			name = "[CP] Embed Pods Frameworks";
 			outputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-WatchChainIOS/Pods-WatchChainIOS-frameworks-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			outputPaths = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
@@ -720,6 +729,7 @@
 		};
 		63D75C1C295304E8008F28F0 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = DB3F2AEDA175128DE5788E71 /* Pods-WatchChainIOS.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -755,6 +765,7 @@
 		};
 		63D75C1D295304E8008F28F0 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4CB246C4EB693EAFF1B3D426 /* Pods-WatchChainIOS.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
